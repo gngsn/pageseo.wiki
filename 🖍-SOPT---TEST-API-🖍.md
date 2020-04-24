@@ -1,6 +1,4 @@
-Welcome to the pageseo_src wiki!
-
-BASE URL : 13.209.144.115:3333/
+✔️ BASE URL : 13.209.144.115:3333/
 
 
 유저
